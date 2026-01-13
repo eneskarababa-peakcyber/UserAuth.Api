@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\backend",
+    "\\backend\\Data",
+    "\\backend\\DTOs",
+    "\\DTOs",
+    "\\Migrations",
+    "\\Models",
+    "\\obj",
+    "\\Properties"
+  ],
+  "SelectedNode": "\\UserAuth.Api.csproj",
+  "PreviewInSolutionExplorer": false
+}
